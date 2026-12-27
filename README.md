@@ -483,6 +483,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 > E-Commerce platforms.
 
+- <img src="https://mealprepfinder.com/favicon-32.png" height="14"/> [MealPrepFinder True Cost](https://github.com/TommyTurboTech/mealprepfinder-open-data)<sup><sup>⭐</sup></sup> - Free, read-only remote Streamable HTTP MCP server for US meal delivery True Cost pricing (shipping and mandatory fees included), cook-vs-buy math, and 649 meal services and planning apps under CC BY 4.0.
 - <img src="https://www.mercadolibre.com.ar/favicon.ico" height="14" alt="MercadoLibre Logo" /> [Mercado Libre](https://mcp.mercadolibre.com/) - Mercado Libre's official MCP server, offering tools to interact with our marketplace, simplifying tasks and product integration.
 - <img src="https://shopsavvy.com/favicon.ico" height="14" alt="ShopSavvy Logo" /> **[ShopSavvy](https://github.com/shopsavvy/shopsavvy-mcp-server)**<sup><sup>⭐</sup></sup> - Complete product and pricing data solution for AI assistants. Search for products by barcode/ASIN/URL, access detailed product metadata, access comprehensive pricing data from thousands of retailers, view and track price history, and more. Published as `@shopsavvy/mcp-server`.
 
